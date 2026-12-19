@@ -62,11 +62,11 @@ npx lonewolfyx
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript       5 hrs 41 mins         █████████▓░░░░░░░░░░░░░░░   38.34 %
-Markdown         2 hrs 40 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.99 %
-Java             1 hr 51 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.52 %
-Other            1 hr 51 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.51 %
-JavaScript       32 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 %
+TypeScript       3 hrs 18 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.07 %
+Markdown         3 hrs 12 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.33 %
+Other            2 hrs 4 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.81 %
+JavaScript       1 hr 47 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.95 %
+SQL              1 hr 25 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.51 %
 ```
 
 <!--END_SECTION:waka-->

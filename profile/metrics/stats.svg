@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">OldDriver&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 281, Total Commits  : 9322, Total PRs: 899, Total PRs Merged: 875, Merged PRs Percentage: 97.33, Total PRs Reviewed: 1, Total Issues: 38, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 5, PRs Reviewed: 4, Issues Commented: 12, Contributed to (last year): 54</desc>
+        <desc id="descId">Total Stars Earned: 281, Total Commits  : 9327, Total PRs: 899, Total PRs Merged: 875, Merged PRs Percentage: 97.33, Total PRs Reviewed: 1, Total Issues: 38, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 5, PRs Reviewed: 4, Issues Commented: 12, Contributed to (last year): 54</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 36.77237019484005;
+        stroke-dashoffset: 36.77214376685723;
       }
     }
   

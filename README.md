@@ -18,14 +18,15 @@
 
 ```zsh
 $ whoami
-lonewolfyx · Design Engineer · Open Source Contributor
+lonewolfyx · FullStack Developer · Design Engineer · Open Source Contributor
 
 $ echo stack
-> Frontend  :: JavaScript, TypeScript, Vue.js, React, Nuxt, TailwindCSS
-> Backend   :: Node.js, NestJS, Python, PHP
-> Runtime   :: Bun, Pnpm, Node
-> Tooling   :: Vite, Rolldown, Tsup, TsDown, Turbo
-> Database  :: PostgreSQL, MySQL, Redis
+> Frontend   :: JavaScript, TypeScript, Vue.js, React, Nuxt, TailwindCSS, UniApp
+> Backend    :: Java(SpringBoot), Node.js(NestJS,Bun-Service), Python(FastAPI), PHP(ThinkPHP/Laravel)
+> Runtime    :: Docker, Bun, Pnpm, Node
+> Tooling    :: Maven, Vite, Rolldown, Tsup, TsDown, Turbo
+> Database   :: PostgreSQL, MySQL, Redis
+> Middleware :: Spring Alibaba, Nacos, Sentinel, Seata, ELK
 ```
 
 > know more about the front-end tool can read [FE Stack](https://fe-stack.vercel.app/)
